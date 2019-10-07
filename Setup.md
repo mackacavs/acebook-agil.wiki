@@ -21,7 +21,7 @@ To log into Circle CI go to circleci.com, login using github account, select ace
 To install Heroku, use brew : brew tap heroku/brew && brew install heroku
 Log in by typing 'heroku login -i' on terminal.
 
-We then followed the Deploying to Production section of the instructions in https://codingitwrong.com/2018/07/02/rails-the-easiest-way-to-create-a-web-service.html.  And then used the instructions in https://devcenter.heroku.com/articles/getting-started-with-rails4#write-your-app to create a 'Hello World' welcome page.
+We then followed the Deploying to Production section of the instructions in https://codingitwrong.com/2018/07/02/rails-the-easiest-way-to-create-a-web-service.html.  And then used the instructions in https://devcenter.heroku.com/articles/getting-started-with-rails5 to create a 'Hello World' welcome page.
 
 rails server will run the app on localhost 3000
 
