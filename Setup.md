@@ -12,3 +12,5 @@ We decided to use Circle CI (https://circleci.com/docs/2.0/language-ruby/) - All
 
 --format RspecJunitFormatter
 --out rspec.xml
+
+To log into Circle CI go to circleci.com, login using github account, select acebook-agil and click button to follow -> you are then taken to the https://circleci.com/dashboard and can see each run of rspec for the project.
