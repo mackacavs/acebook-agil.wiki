@@ -27,4 +27,6 @@ rails server will run the app on localhost 3000
 
 To deploy code to heroku, we needed to merge our branch into master and run git push heroku master which will push the production code to https://hidden-ocean-16005.herokuapp.com/.
 
+Note - for future reference the circleci config parrelelism determines how many builds heroku will run, if you are on the free version you can only have one instance and therefore this parameter should be 1 or any extra build will fail.
+
 
