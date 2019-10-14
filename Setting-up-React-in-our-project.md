@@ -13,3 +13,5 @@ Adding this to the app.js file to set routing paths for example
 
 * Create a new component structure. ** src/components/test/test.js**
 * Create the test.js file in the folder with a test component.  
+
+
